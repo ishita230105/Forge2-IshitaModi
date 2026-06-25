@@ -20,5 +20,7 @@ export default defineConfig({
         watch: {
             ignored: ['**/storage/framework/views/**'],
         },
+        // Allows Vite assets to be requested cross-origin by your frontend if separated
+        cors: true, 
     },
 });
