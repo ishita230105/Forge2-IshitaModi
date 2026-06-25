@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://127.0.0.1:8000/api',
+  baseURL: 'https://forge2-ishita-modi-backend-l71wqdtar-ishitas-projects-3e8a025d.vercel.app/',
   headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
 });
 
